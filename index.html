@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mick Wiertel portfolio</title>
+<meta name="claude:search" content="A game design portfolio website for a level and narrative designer. It opens with a looping gameplay clip, then five project cards that each play a short clip, and an about and contact section. Dark or light clean layout with blue accents, like a personal portfolio or showreel site.">
+<meta name="description" content="Mick Wiertel, level designer with a narrative focus: a UE5 isometric tactics level (Forest of the Lost), Nova Light ground levels and the Assessment map in Halo Infinite Forge.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="name" href="index.html">Mick Wiertel</a>
+  <nav><a href="index.html#work" aria-current="page">Work</a><a href="index.html#about">About</a><a href="resume.pdf">Resume</a></nav>
+</div></header>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .role{font:600 20px "Space Grotesk",sans-serif;color:var(--acc);margin-bottom:12px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.show a{display:block;height:100%}
+.show .arr{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0 0 3px}
+.show .arr:hover,.show .arr:focus-visible{background:var(--acc)}
+.show .prev{left:10px}.show .next{right:10px}
+.show .cap{position:absolute;left:12px;bottom:12px;height:auto;background:rgba(0,0,0,.6);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:5px 12px;border-radius:999px}
+</style>
+<section class="band hero"><div class="wrap">
+  <div>
+    <div class="role">Level Designer</div>
+    <h1>Mick Wiertel</h1>
+    <p class="lead">Level designer with a narrative focus. I create worlds players can immerse themselves in through environmental storytelling.</p>
+    <div class="btns"><a class="btn" href="#work">See the work</a><a class="btn ghost" href="resume.pdf">Resume</a><a class="btn ghost" href="#contact">Contact</a></div>
+  </div>
+  <div class="vid show">
+    <a id="showlink" href="isometric.html" aria-label="Forest of the Lost: Isometric Tactics Level"><video id="showvid" src="media/iso-forest-flyaround.mp4" poster="media/iso-forest-flyaround.jpg" autoplay muted loop playsinline></video></a>
+    <a class="cap" id="showcap" href="isometric.html">Forest of the Lost: Isometric Tactics Level</a>
+    <button class="arr prev" type="button" aria-label="Previous project">&#8249;</button>
+    <button class="arr next" type="button" aria-label="Next project">&#8250;</button>
+  </div>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:24px}
+.card{color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:12px}
+.card video{display:block;border-radius:14px;aspect-ratio:16/9;object-fit:cover;width:100%;background:#000}
+.cv{position:relative}.lvtag{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px}
+.card h3{margin:4px 0 0}.card p{margin:0;color:var(--soft)}
+.card:hover h3{color:var(--acc)}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="cards">
+    <a class="card" href="isometric.html"><video src="media/iso-forest-play.mp4" poster="media/iso-forest-play.jpg" muted loop playsinline preload="none" aria-label="Forest of the Lost in play"></video><h3>Forest of the Lost</h3><p>An isometric tactics level inspired by tactical JRPGs, built in Unreal Engine 5, with a full level design doc, planning maps and a pacing map.</p></a>
+    <a class="card" href="halo-forge.html"><video src="media/halo-06.mp4" poster="media/halo-06.jpg" muted loop playsinline preload="none" aria-label="Assessment, a Halo Infinite Forge map"></video><h3>Assessment</h3><p>A fan-made 4v4 Tactical map built in Halo Infinite's Forge mode, with a full area breakdown of my design process.</p></a>
+    <a class="card" href="lyra.html"><div class="cv"><video src="media/lyra-lab-flyaround.mp4" poster="media/lyra-lab-flyaround.jpg" muted loop playsinline preload="none" aria-label="Flyaround of the Lyra industrial lab level" data-levels="media/lyra-lab-flyaround.mp4|media/lyra-lab-flyaround.jpg|Level 1: Industrial Lab;media/lyra-greybox-loop.mp4|media/lyra-greybox-loop.jpg|Level 2: Outdoor Facility"></video><span class="lvtag">Level 1: Industrial Lab</span></div><h3>Lyra Shooter Levels</h3><p>Two third-person shooter blockouts in Unreal Engine 5: an industrial lab and an outdoor facility.</p></a>
+    <a class="card" href="nova-light.html"><video src="media/novalight-loop.mp4" poster="media/novalight.jpg" muted loop playsinline preload="none" aria-label="Nova Light ground level map in 3D"></video><h3>Nova Light: Ground Levels</h3><p>Turn-based tactical battle maps for a sci-fi RPG built in Twine.</p></a>
+    <a class="card" href="snow-level.html"><video src="media/snow-flyaround.mp4" poster="media/snow-flyaround.jpg" muted loop playsinline preload="none" aria-label="Flyaround of the Fantasy Snow Level"></video><h3>Fantasy Snow Level</h3><p>A narrative-driven night mountain pass in Unreal Engine 5, with floating rocks, giant chains and a fractured magic circle.</p></a>
+  </div>
+</div></section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.about img{border-radius:14px;width:100%;aspect-ratio:1;object-fit:cover}
+.skills{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.skills li{padding:12px 16px;background:var(--field);border-radius:10px}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}.about img{max-width:420px}}
+</style>
+<section class="band about" id="about"><div class="wrap">
+  <img src="media/profile.jpg" alt="Mick Wiertel">
+  <div>
+    <h2>About</h2>
+    <p>I'm drawn to the stories a place can tell without a single line of dialogue: a collapsed elevator in an aging training facility, a patch of light at the edge of a dark forest. I build levels around moments like those, then make sure they still play well when the pressure is on.</p>
+    <p>I'm open to junior level design roles.</p>
+    <h3 style="margin-top:28px">What I Bring</h3>
+    <ul class="skills">
+      <li><strong>Planning before building.</strong> Top-down maps, flow and enemy movement plans, pacing maps and a full level design doc.</li>
+      <li><strong>Layouts that read through play.</strong> Routes, landmarks, sightlines and elevation that guide players and teach them without tutorial pop-ups.</li>
+      <li><strong>Story told by the space.</strong> Levels whose layout, lighting and set dressing carry the narrative.</li>
+      <li><strong>Range across genres and tools.</strong> Turn-based tactics, multiplayer shooters and narrative exploration in Unreal Engine 5, Halo Infinite's Forge and Twine.</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--acc);color:#fff}
+.contact a{color:#fff}
+.contact .rows{display:flex;gap:32px;flex-wrap:wrap;font-size:18px;margin-top:12px}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Let's Connect</h2>
+  <div class="rows">
+    <div>Email: <a href="mailto:Mick.wiertel@gmail.com">Mick.wiertel@gmail.com</a></div>
+    <div><a href="https://www.linkedin.com/in/mick-wiertel-b333672b3/">LinkedIn</a></div>
+    <div><a href="resume.pdf">Resume (PDF)</a></div>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-block:24px"><div class="wrap"><span>Mick Wiertel · Level Designer</span><span class="soft">Level design with a narrative focus</span></div></footer>
+
+<script>
+{
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const io = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting && !still) v.play().catch(()=>{}); else v.pause(); }), {threshold:0.3});
+  document.querySelectorAll(".card video").forEach(v => io.observe(v));
+  // cards for projects with two levels switch between them every 8 s
+  document.querySelectorAll(".card video[data-levels]").forEach(v => {
+    const lv = v.dataset.levels.split(";").map(x => x.split("|")), tag = v.parentNode.querySelector(".lvtag");
+    let i = 0;
+    if (!still) setInterval(() => {
+      const r = v.getBoundingClientRect();
+      if (document.hidden || r.bottom < 0 || r.top > innerHeight) return;
+      i = (i + 1) % lv.length;
+      v.poster = lv[i][1]; v.src = lv[i][0]; v.play().catch(()=>{});
+      tag.textContent = lv[i][2];
+    }, 8000);
+  });
+}
+</script>
+<script>
+{
+  const shows = [
+    ["media/iso-forest-flyaround.mp4","media/iso-forest-flyaround.jpg","Forest of the Lost: Isometric Tactics Level","isometric.html"],
+    ["media/halo-06.mp4","media/halo-06.jpg","Assessment: Halo Infinite Forge Map","halo-forge.html"],
+    ["media/lyra-lab-flyaround.mp4","media/lyra-lab-flyaround.jpg","Lyra Shooter Levels","lyra.html"],
+    ["media/novalight-loop.mp4","media/novalight.jpg","Nova Light: Ground Levels","nova-light.html"],
+    ["media/snow-flyaround.mp4","media/snow-flyaround.jpg","Fantasy Snow Level","snow-level.html"]
+  ];
+  const v = document.getElementById("showvid"), l = document.getElementById("showlink"), c = document.getElementById("showcap");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let i = 0;
+  const go = d => {
+    i = (i + d + shows.length) % shows.length;
+    const [src, poster, name, href] = shows[i];
+    v.poster = poster; v.src = src;
+    if (!still) v.play().catch(()=>{});
+    l.href = href; l.setAttribute("aria-label", name);
+    c.href = href; c.textContent = name;
+  };
+  // passive rotation: next project every 9 s; restarts after a click, pauses on hover or when the tab is hidden
+  const box = document.querySelector(".show");
+  let timer = null, hover = false;
+  const start = () => { clearInterval(timer); if (!still) timer = setInterval(() => { if (!hover && !document.hidden) go(1); }, 9000); };
+  box.addEventListener("mouseenter", () => hover = true);
+  box.addEventListener("mouseleave", () => hover = false);
+  document.querySelector(".show .prev").addEventListener("click", () => { go(-1); start(); });
+  document.querySelector(".show .next").addEventListener("click", () => { go(1); start(); });
+  start();
+}
+</script>
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll("video[autoplay]").forEach(v=>{v.removeAttribute("autoplay");v.pause()})</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forest of the Lost: Isometric Tactics Level</title>
+<meta name="claude:search" content="A project page from a game design portfolio about Forest of the Lost, an isometric turn-based tactics level built in Unreal Engine 5. It shows the level design doc highlights, hand-drawn flow maps, a pacing map, a flyaround and in-game footage. Clean portfolio layout with videos and planning images.">
+<meta name="description" content="Forest of the Lost, an isometric turn-based tactics level by Mick Wiertel, built in Unreal Engine 5 with a full level design doc, planning maps and a pacing map.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="name" href="index.html">Mick Wiertel</a>
+  <nav><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="resume.pdf">Resume</a></nav>
+</div></header>
+
+<section class="band proj-head"><div class="wrap">
+  <ul class="tags"><li>Level design</li><li>Unreal Engine 5</li><li>Isometric tactics</li><li>Narrative</li></ul>
+  <h1>Forest of the Lost</h1>
+  <p class="lead">An isometric, turn-based tactics level inspired by tactical JRPGs, built in Unreal Engine 5.</p>
+  <dl class="facts"><div><dt>Role</dt><dd>Level designer</dd></div><div><dt>Tool</dt><dd>Unreal Engine 5</dd></div><div><dt>Team</dt><dd>Solo</dd></div><div><dt>When</dt><dd>Oct 2025</dd></div></dl>
+</div></section>
+<style>
+.maps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:16px}
+.maps figure{margin:0}.maps img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.maps figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+.mapfig{margin:16px 0 0;max-width:720px}.mapfig img{width:100%;border-radius:12px;border:1px solid var(--line)}.mapfig figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+</style>
+<section class="band" style="background:var(--field)"><div class="wrap">
+  <h2 id="level">The Level</h2>
+  <p class="soft">The first level of an isometric, turn-based strategy game inspired by Final Fantasy Tactics, Tactics Ogre and Triangle Strategy. Three nobles, usurped by a sect of mages and banished with no memory of how they got there, wake in a mystic forest on the run from a wolf pack. Built on an 8 by 50 tile grid as a 15-minute encounter that teaches the basics without tutorial pop-ups.</p>
+  <p class="soft"><strong>What the space tells the player:</strong> static pines wall in the path, so the only way out is through the wolves. Heavy fog and pre-dawn dark keep it tense, and a patch of light at the far end marks the exit.</p>
+  <style>.doc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px;margin-top:20px}.doc div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.doc h4{margin:0 0 6px;font:600 15px "Space Grotesk",sans-serif}.doc p{margin:0;font-size:15px;color:var(--soft)}</style>
+  <div class="doc">
+    <div><h4>Goal</h4><p>Defeat the wolves or escape. The exit sits past the first three wolves, and every party member has to reach it.</p></div>
+    <div><h4>Party</h4><p>A swordsman who attacks adjacent enemies, an archer who needs distance, and a spearman who strikes from one tile away.</p></div>
+    <div><h4>Enemies</h4><p>Seven wolves, kept simple for a first encounter. Three stand between the party and the exit. Once two fall, four more spawn behind the party, and one of those has a howl that gives the pack extra movement.</p></div>
+    <div><h4>Teaching by space</h4><p>Raised rocks give ranged attacks an elevation bonus. The game never points it out, so observant players discover it on their own.</p></div>
+  </div>
+  <p style="margin-top:16px"><a href="media/forest-level-design-doc.pdf">Read the full level design doc (PDF)</a></p>
+  <h3 style="margin-top:28px">Planning</h3>
+  <div class="maps">
+    <figure><a href="media/iso-forest-map-player.png"><img src="media/iso-forest-map-player.png" alt="Top-down plan of the forest level showing player flow routes" loading="lazy"></a><figcaption>Player flow: high-ground and low-ground routes, numbered by the turns it takes to reach each point.</figcaption></figure>
+    <figure><a href="media/iso-forest-map-enemy.png"><img src="media/iso-forest-map-enemy.png" alt="Top-down plan of the forest level showing starting enemy movement" loading="lazy"></a><figcaption>Starting enemies: planned movement, by turn.</figcaption></figure>
+    <figure><a href="media/iso-forest-map-secondary.png"><img src="media/iso-forest-map-secondary.png" alt="Top-down plan of the forest level showing secondary enemy movement" loading="lazy"></a><figcaption>Secondary enemies: planned movement and ability use, by turn.</figcaption></figure>
+  </div>
+  <figure class="mapfig" style="margin-top:24px"><a href="media/iso-forest-pacing.png"><img src="media/iso-forest-pacing.png" alt="Pacing map for the Forest of the Lost showing intensity over level progress" loading="lazy"></a><figcaption>Pacing: intensity starts mid-high as the party flees one pack, eases as wolves fall, spikes when reinforcements spawn, then winds down to the escape.</figcaption></figure>
+  <h3 style="margin-top:32px">The Built Level</h3>
+  <p class="soft">The full board, from the party's start to the exit.</p>
+  <div class="vid"><video src="media/iso-forest-flyaround.mp4" poster="media/iso-forest-flyaround.jpg" controls muted loop playsinline preload="metadata"></video></div>
+  <h3 style="margin-top:32px">In Play</h3>
+  <p class="soft">The level running in game. The party's opening dialogue sets up the urgency: they can see the exit, the pack is still on their tail, and a fight ahead is unavoidable.</p>
+  <div class="vid" style="aspect-ratio:1274/592"><video src="media/iso-forest-play.mp4" poster="media/iso-forest-play.jpg" controls muted playsinline preload="none"></video></div>
+</div></section>
+
+<section class="band" style="padding-block:40px"><div class="wrap btns"><a class="btn ghost" href="index.html#work">All projects</a><a class="btn" href="index.html#contact">Contact Mick</a></div></section>
+<footer class="band" style="padding-block:24px"><div class="wrap"><span>Mick Wiertel · Level Designer</span><span class="soft">Level design with a narrative focus</span></div></footer>
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll("video[autoplay]").forEach(v=>{v.removeAttribute("autoplay");v.pause()})</script>
+</body>
+</html>
